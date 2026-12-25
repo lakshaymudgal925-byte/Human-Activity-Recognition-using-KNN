@@ -1,0 +1,18 @@
+{
+    "accuracy": 0.8920936545639634,
+    "balanced_accuracy": 0.8867897531033729,
+    "macro_precision": 0.8990344924669612,
+    "macro_recall": 0.8867897531033729,
+    "macro_f1": 0.8885563333338213,
+    "weighted_f1": 0.8909253848530149,
+    "best_cv_macro_f1": 0.976821046711451,
+    "best_params": {
+        "knn__weights": "uniform",
+        "knn__p": 1,
+        "knn__n_neighbors": 3,
+        "knn__metric": "minkowski"
+    },
+    "n_train": 7352,
+    "n_test": 2947,
+    "n_features": 561
+}
